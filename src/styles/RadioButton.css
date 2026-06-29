@@ -1,0 +1,18 @@
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #1d2226;
+}
+
+.radio-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #6c25ff;
+}
+
+.radio-option span {
+  user-select: none;
+}

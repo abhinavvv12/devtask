@@ -1,0 +1,35 @@
+.landing{
+    height:100%;
+    display:flex;
+    align-items:flex-end;
+}
+
+.landing-bottom{
+    width:100%;
+    padding:32px 24px;
+}
+
+.landing-bottom h1{
+    font-size:28px;
+    font-weight:700;
+    color:#1D2226;
+    margin-bottom:12px;
+}
+
+.landing-bottom p{
+    color:#7D7D7D;
+    font-size:18px;
+    line-height:28px;
+    margin-bottom:28px;
+}
+
+.create-btn{
+    background:#6C25FF;
+    color:white;
+    margin-bottom:10px;
+}
+
+.login-btn{
+    background:#CEBAFB;
+    color:#1D2226;
+}

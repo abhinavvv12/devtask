@@ -1,0 +1,23 @@
+.button{
+
+    width:100%;
+
+    height:46px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.button:hover{
+
+    opacity:.92;
+}
