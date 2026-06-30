@@ -1,5 +1,6 @@
 import MobileContainer from "../components/MobileContainer";
 import "../styles/ProfilePage.css";
+import profile from "../assets/b454fe21-628a-4409-9998-8eec20a8bb3d.png";
 
 const ProfilePage = () => {
   return (
@@ -17,7 +18,7 @@ const ProfilePage = () => {
             <div className="profile-image-container">
 
               <img
-                src="https://i.pravatar.cc/100?img=32"
+                src={profile}
                 alt="Profile"
                 className="profile-image"
               />
